@@ -323,3 +323,53 @@ section[id]{scroll-margin-top:86px}
 @media (prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
 }
+
+/* ---------- v2: services, programs, clubs ---------- */
+.sub-short{display:inline}
+.sub-full{display:none}
+@media (min-width:560px){
+  .sub-short{display:none}
+  .sub-full{display:inline}
+}
+
+.services{grid-template-columns:1fr}
+@media (min-width:560px){.services{grid-template-columns:repeat(2,1fr)}}
+.service-card{display:flex;flex-direction:column;gap:8px}
+.service-card h3{font-size:19px;color:var(--navy)}
+.service-card p{color:var(--muted);font-size:15px}
+.service-note{font-size:13.5px!important;color:#7C8CA6!important;border-top:1px dashed var(--line);padding-top:10px;margin-top:2px}
+.icon-badge{
+  display:inline-grid;place-content:center;width:44px;height:44px;border-radius:13px;
+  background:#EDF3FB;color:var(--blue);margin-bottom:6px;
+}
+.icon-badge svg{width:24px;height:24px}
+.icon-badge.soft{background:#FFF3E4;color:#C4711A;width:40px;height:40px;border-radius:12px}
+.icon-badge.soft svg{width:22px;height:22px}
+
+.programs{grid-template-columns:1fr}
+@media (min-width:820px){.programs{grid-template-columns:1.1fr .9fr}}
+.program-card{display:flex;flex-direction:column;gap:12px;border-color:#DCE6F5}
+.program-head{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.program-card h3{font-size:20px;color:var(--navy)}
+.badge-open{
+  display:inline-block;font-size:12px;font-weight:700;color:#12603A;
+  background:#E4F6EC;border:1px solid #BEE6D0;border-radius:999px;padding:4px 11px;
+}
+.prog-meta{display:flex;flex-wrap:wrap;gap:8px}
+.prog-meta li{
+  font-size:13.5px;font-weight:600;color:var(--navy);background:var(--cream);
+  border:1px solid var(--line);border-radius:10px;padding:7px 12px;
+}
+.prog-note{font-size:13px;color:#8A99AF}
+.prog-lead{color:var(--muted);font-size:15px}
+.langs-chips{display:flex;flex-wrap:wrap;gap:8px}
+.langs-chips .chip{font-size:14px;padding:8px 14px}
+.program-card .link-arrow{margin-top:auto;padding-top:6px}
+
+.clubs{grid-template-columns:1fr}
+@media (min-width:560px){.clubs{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:980px){.clubs{grid-template-columns:repeat(3,1fr)}}
+.club-card{display:flex;flex-direction:column;gap:8px}
+.club-card h3{font-size:18px;color:var(--navy)}
+.club-card p{color:var(--muted);font-size:14.5px}
+.app-en{direction:ltr;text-align:right;font-size:13px;color:#8A99AF;font-weight:600;letter-spacing:.4px;margin-top:-6px}
